@@ -1,0 +1,163 @@
+/*header*/
+
+.typewriter {
+  overflow: hidden;
+  white-space: nowrap;
+  margin: 0 auto;        
+  letter-spacing: 2px;
+  animation: typing 7s linear;
+  text-align: center;    
+  display: block;       
+  width: fit-content;    
+}
+
+@keyframes typing {
+  from {width:0}
+  to{width:100%}
+}
+
+/* NAVIGATION*/
+ul{
+  list-style:none;
+display: flex; 
+  justify-content: space-around; 
+  align-items: center;
+  background-color: #ffb6ff;
+  border-radius:2px;
+  padding:2px;
+}
+
+ul li {
+  position: relative;
+}
+
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%; 
+  left: 0;
+  background-color: #ffb6ff;
+  min-width: 250px;
+  z-index: 999;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+}
+.dropdown li{
+  width:100%;
+  display:block;
+overflow: visible;
+}
+
+.dropdown a {
+  background-color: #ffb6ff;
+  padding: 15px 20px;
+  display: block;
+  white-space: normal; 
+}
+
+ul li a{
+  display:block;
+  padding:25px 20px;
+  font-size:25px;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  color:black;
+  font-size:25px;
+  font-weight:bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+ul li  .dropdown{
+  display:block;
+position:absolute;
+z-index:999;
+display:none;
+padding:0;
+min-width:600px;
+}
+
+ul li a:hover{
+  background-color: #b40f61;
+  border-radius: 2px;
+}
+
+ul li:hover .dropdown{
+  display:block;
+  width:100%;
+}
+
+/*layout*/
+
+.container {
+  display: flex;
+  align-items: flex-start;
+  padding: 5px;
+  width: 100%;
+}
+
+.description {
+  flex: 1;              
+  max-width: 50%;       
+  padding-right: 20px;
+  color: #ffb6ff;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 22px;
+}
+.outline-text {
+  -webkit-text-stroke: 1px black;
+  color:purple;
+}
+
+.photo {
+  flex: 1;              
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;    
+}
+
+.photo img {
+  width: 120%;           
+  height: auto;
+  border: 7px solid hotpink;
+  border-radius: 10px;
+  object-fit: contain;   
+  margin-top:40px;
+}
+
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+  ul {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+
+  ul li {
+    width: 100%;
+  }
+
+  ul li a {
+    font-size: 20px;
+    padding: 15px 10px;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .dropdown {
+    position: static;
+    min-width: 100%;
+    box-shadow: none;
+  }
+
+  .dropdown a {
+    font-size: 18px;
+    padding: 12px 10px;
+  }
+}
