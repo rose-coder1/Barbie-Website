@@ -1,104 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="el">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Μαγικός κόσμος της Barbie</title>
-    <!--external css--> 
-    <link rel="stylesheet" href="css/styles.css">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Μαγικός κόσμος της Barbie</title>
+        <!--external css-->
+        <link rel="stylesheet" href="./css/styles.css" />
     </head>
-<body>
-<!--internal css-->
-  <style>
-  body{
-    background-color: #E0218A;
-}
-  
-header{background-image:url(images/sparkl.jpg);
-    color:white;
-    display:flex;
-    text-align: center;
-   font-size: 25px;
-    text-shadow:black 7px 5px 4px;
--webkit-text-stroke: 1px #b40f61;
-font-family:sans-serif;
-margin:0;
-padding:0;
-}
+    <body>
+        <!--internal css-->
+        <style>
+            body {
+                background-color: #e0218a;
+            }
 
-footer{
-  background-color: #ffb6ff;
-  text-align:center;
-  font-size: 25px;
-  color:#b40f61;
-  border-radius: 2px;
-  padding:5px;
-}
-</style>
+            header {
+                background-image: url(images/sparkl.jpg);
+                color: white;
+                display: flex;
+                text-align: center;
+                font-size: 25px;
+                text-shadow: black 7px 5px 4px;
+                -webkit-text-stroke: 1px #b40f61;
+                font-family: sans-serif;
+                margin: 0;
+                padding: 0;
+            }
 
-<!--header-->
-<header>
- <div class="typewriter">
-    <h1>Καλώς ήρθατε στον  μαγικό κόσμο της Barbie</h1>
-    </div>
-</header>
+            footer {
+                background-color: #ffb6ff;
+                text-align: center;
+                font-size: 25px;
+                color: #b40f61;
+                border-radius: 2px;
+                padding: 5px;
+            }
+        </style>
 
+        <!--header-->
+        <header>
+            <div class="typewriter">
+                <h1>Καλώς ήρθατε στον μαγικό κόσμο της Barbie</h1>
+            </div>
+        </header>
 
-<!--audio-->
-<audio autoplay loop>
-  <source src="audios/Barbie - 12 Dancing Princesses (Theme - Wed Reprise) [Audio] _ Barbie in the 12 Dancing Princesses.mp3" type="audio/mpeg" >
-</audio>
+        <!--audio-->
+        <audio autoplay loop>
+            <source
+                src="audios/Barbie - 12 Dancing Princesses (Theme - Wed Reprise) [Audio] _ Barbie in the 12 Dancing Princesses.mp3"
+                type="audio/mpeg"
+            />
+        </audio>
 
-<!--navigation menu-->
-<nav>
-<ul>
-<li><a href="#" class="outline-text">Αρχική</a></li>
-<li><a href="html/aboutus.html"class="outline-text">Σχετικά με εμάς</a></li>
-<li>
-    <a href="#"class="outline-text">Ταινίες</a>
-    <ul class="dropdown">
-<li> <a href="html/nutcracker.html"class="outline-text">Η Barbie στον Καρυοθραύστη</a></li>
-<li><a href="html/christmas.html"class="outline-text">Η Barbie και το Πνεύμα των Χριστουγέννων</a></li>
-<li><a href="html/lakeswan.html"class="outline-text">Η Barbie στη Λίμνη των Κύκνων</a></li>
-</ul>
-</li>
-<li><a href="html/contact.html"class="outline-text">Επικοινωνία</a></li>
-</ul>
-</nav>
+        <!--navigation menu-->
+        <nav>
+            <ul>
+                <li><a href="#" class="outline-text">Αρχική</a></li>
+                <li>
+                    <a href="html/aboutus.html" class="outline-text"
+                        >Σχετικά με εμάς</a
+                    >
+                </li>
+                <li>
+                    <a href="#" class="outline-text">Ταινίες</a>
+                    <ul class="dropdown">
+                        <li>
+                            <a href="html/nutcracker.html" class="outline-text"
+                                >Η Barbie στον Καρυοθραύστη</a
+                            >
+                        </li>
+                        <li>
+                            <a href="html/christmas.html" class="outline-text"
+                                >Η Barbie και το Πνεύμα των Χριστουγέννων</a
+                            >
+                        </li>
+                        <li>
+                            <a href="html/lakeswan.html" class="outline-text"
+                                >Η Barbie στη Λίμνη των Κύκνων</a
+                            >
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="html/contact.html" class="outline-text"
+                        >Επικοινωνία</a
+                    >
+                </li>
+            </ul>
+        </nav>
 
+        <!--main layout-->
+        <main class="container">
+            <!--movie description-->
+            <section class="description">
+                <h2 class="outline-text">Καλώς ήρθες στον μαγικό μου κόσμο.</h2>
+                <p>
+                    <i
+                        >Γεια σου,είμαι η Barbie!Όχι η Barbie που ήξερες μέχρι
+                        πρότινος!Είμαι η Barbie από ένα παρελθόν..όχι πολύ
+                        μακρινό! Έχω μεγαλώσει γενιά παιδιών με αγάπη και με
+                        θαλπωρή!Έχω μαζέψει όλη την οικογένεια για να απολαύσουν
+                        μια βραδιά ταινιών μου και συνόδευα τα παιδιά σε πολλές
+                        περιπέτειες τους εν ώρα παιχνιδιού.Μέσω των ταινιών
+                        μου,τους έμαθα να πιστεύουν στον εαυτό τους,να
+                        αγαπάνε,να φροντίζουν, να μοιράζονται,να βρίσκουν την
+                        δύναμη μέσα τους και μπροστά σε κάθε τους δυσκολία να
+                        είναι θαρραλέα.Να εκφράζουν την δημιουργικότητα τους και
+                        να μην παραιτούνται,να κυνηγούν διαρκώς τα όνειρα τους
+                        γιατί κάνοντας το σωστό και το καλό,υπάρχει αυτή η
+                        μαγεία που δεν μας αφήνει ποτέ να πέσουμε...και αυτή
+                        πηγάζει από μέσα μας.Σε προσκαλώ να δεις τον κόσμο με
+                        μία άλλη ματιά μέσα από τις ταινίες πατώντας στην
+                        συγκεκριμένη κατηγορία..Καλή διασκέδαση!
+                    </i>
+                </p>
+            </section>
 
-<!--main layout-->
-<main class="container">
+            <!-- img-->
+            <section class="photo">
+                <img src="images/barbie.webp" alt="barbie background" />
+            </section>
+        </main>
 
-<!--movie description-->
-<section class="description">
-<h2 class="outline-text">Καλώς ήρθες στον μαγικό μου κόσμο.</h2>
-<p ><i>Γεια σου,είμαι η Barbie!Όχι η Barbie που ήξερες μέχρι πρότινος!Είμαι η Barbie από ένα παρελθόν..όχι πολύ μακρινό!
-    Έχω μεγαλώσει γενιά παιδιών με αγάπη και με θαλπωρή!Έχω μαζέψει όλη την οικογένεια για να 
-    απολαύσουν μια βραδιά ταινιών μου και συνόδευα τα παιδιά σε πολλές περιπέτειες τους εν ώρα
-    παιχνιδιού.Μέσω των ταινιών μου,τους έμαθα να πιστεύουν στον εαυτό τους,να αγαπάνε,να φροντίζουν,
-    να μοιράζονται,να βρίσκουν την δύναμη μέσα τους και μπροστά σε κάθε τους δυσκολία να είναι
-    θαρραλέα.Να εκφράζουν την δημιουργικότητα τους και να μην παραιτούνται,να κυνηγούν διαρκώς τα
-    όνειρα τους γιατί κάνοντας το σωστό και το καλό,υπάρχει αυτή η μαγεία που δεν μας αφήνει
-    ποτέ να πέσουμε...και αυτή πηγάζει από μέσα μας.Σε προσκαλώ να δεις τον κόσμο με μία άλλη
-    ματιά μέσα από τις ταινίες πατώντας στην συγκεκριμένη κατηγορία..Καλή διασκέδαση!
-</i>
-</p>
-</section>
-
-<!-- img-->
-<section class="photo">
-    <img src="images/barbie.webp" alt="barbie background">
-</section>
-</main>
-
-<!--footer-->
-<footer>
-    <b>© Barbie Project Αντωνία Ζάχου ΙΕΚ ΑΚΜΗ 2026</b>
-</footer>
-
-
-
-
-</body>
+        <!--footer-->
+        <footer>
+            <b>© Barbie Project Αντωνία Ζάχου ΙΕΚ ΑΚΜΗ 2026</b>
+        </footer>
+    </body>
 </html>
